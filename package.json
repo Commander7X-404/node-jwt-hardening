@@ -1,0 +1,20 @@
+{
+  "name": "node-jwt-hardening",
+  "version": "1.0.0",
+  "description": "Express middleware demonstrating strict RS256 JWT verification and algorithm confusion mitigation.",
+  "main": "src/middleware/verifyJwt.js",
+  "scripts": {
+    "test": "node --test tests/verifyJwt.test.js"
+  },
+  "keywords": [
+    "security",
+    "jwt",
+    "express",
+    "authentication"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
